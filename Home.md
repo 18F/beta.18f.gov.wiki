@@ -1,1 +1,1 @@
-Welcome to the beta.18f.gov wiki!
+Beta.18f.gov is a repository for working on a total redesign of 18f.gsa.gov. This wiki is for cataloging research and design decisions. It will contain descriptions of each sprint and summaries of research findings.
