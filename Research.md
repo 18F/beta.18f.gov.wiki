@@ -2,7 +2,7 @@
 
 ### Intake process
 
-#### Old agendas ([April through November 2015](https://docs.google.com/document/d/1h1dV86D2aTlLiSLyomLoNdGaP7hf2lJhjXf7xPVV49E/edit#heading=h.6rp71cgfo082)
+#### Old agendas ([April through November 2015](https://docs.google.com/document/d/1h1dV86D2aTlLiSLyomLoNdGaP7hf2lJhjXf7xPVV49E/edit#heading=h.6rp71cgfo082))
 
 #### Living agenda ([since Nov. 2015](https://docs.google.com/document/d/1ssFdsuGLA_ZQt286ZZeeaXuhuqpNUa5ETY6dx-hXZOI/edit))
 
@@ -45,7 +45,7 @@ Journalist wrote an 18F staff member asking about the USEITI project, when it wa
 
 Many of these boards are sprint retrospectives. The research oriented boards are listed below.
 
-### [Homepage Usability feedback (from March 2014)](https://app.mural.ly/t/gsa6/m/gsa6/1430147006067)
+### [Homepage Usability feedback (from March 2014)](https://app.mural.ly/t/gsa6/m/gsa6/1430147006067))
 
 - Study based on people using a mocked up version of the homepage and a team bio through invision
 - Six participants asked the following questions:
@@ -90,7 +90,7 @@ Most of this is from research done in late 2014. The idea was to begin a content
 - Tested the new team page and bio pages
 - Based on [this script](https://docs.google.com/document/d/1IkVVJrnLeF10miqTzPPW6GqTPpfuHXfP1wHJ5re4mzk/edit)
 
-### Interview questions ([led to the answers below](https://docs.google.com/document/d/1t0-iC9Oi3uUO-58J6jGzPlM-aV2RLK-oeBlr5Zhidf4/edit)
+### Interview questions ([led to the answers below](https://docs.google.com/document/d/1t0-iC9Oi3uUO-58J6jGzPlM-aV2RLK-oeBlr5Zhidf4/edit))
 
 - Asked individuals how they came to 18F, what they thought the site was trying to communicate, and what they wanted to know but couldn't find
 
