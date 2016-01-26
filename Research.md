@@ -1,5 +1,46 @@
-## Summary of past research
+## Ongoing sources of data
 
+### Intake process
+
+#### Old agendas ([April through November 2015](https://docs.google.com/document/d/1h1dV86D2aTlLiSLyomLoNdGaP7hf2lJhjXf7xPVV49E/edit#heading=h.6rp71cgfo082)
+
+#### Living agenda ([since Nov. 2015](https://docs.google.com/document/d/1ssFdsuGLA_ZQt286ZZeeaXuhuqpNUa5ETY6dx-hXZOI/edit))
+
+- This and the old agendas contain links to interviews and notes from phone calls with potential partner agencies
+
+### Client specific [intake folders](https://drive.google.com/drive/u/1/folders/0Bw50xHl95jZwfklyNnMwckZwVG4wdzFmSFF2N3ZuQ2xzOVpYMFowVjFwY1F3cFBRWUpweUU)
+
+- Includes notes from intake phone calls, many of these are linked from the agendas, checking there first might save time
+
+### ReOrg documents
+
+- Use our internal organization as a taxonomy for content strategy
+
+### Google analytics
+
+- Most visited pages, search results, 404 errors give a good idea of what people are looking for
+
+### Notes from a phone call with a NYT journalist
+
+- [Original email](https://18f.slack.com/archives/outreach/p1452269435001346)
+- [Discussion in Slack](https://18f.slack.com/archives/outreach/p1452288275001465)
+
+Journalist wrote an 18F staff member asking about the USEITI project, when it was launched, and that it would have been helpful to have a head's up it was coming so he could have used it in a data about land management in the west he was working on. Insight from the call was that our blog and newsletter was not enough and we need a way to lead people to specific posts from the home page. We'd blogged about the project several times while he was working on the article but he didn't see them. The Dashboard, also was not enough mostly because he didn't know about it.
+
+### Core messaging document
+
+- [18F's talking points](https://docs.google.com/document/d/15GE7FhiZ7x6Yhs4oW3CbA-0XRLLsSI59-Qt1oKnWEwY/edit#), we give these to people when they're being interviewed or representing 18F.
+
+### Branding documents
+
+- We'll want to work closely with this team to help them build out the web template elements in the branding guidelines
+
+### U.S. Web Design Standards
+
+- https://playbook.cio.gov/designstandards
+- We'll adopt these standards on beta.18f.gov
+
+## Summary of past research
 ### All the 18f.gsa.gov stuff on [Mural](https://app.mural.ly/t/gsa6/r/1418932663392)
 
 Many of these boards are sprint retrospectives. The research oriented boards are listed below.
@@ -11,7 +52,7 @@ Many of these boards are sprint retrospectives. The research oriented boards are
 
 1. How do you find people in government?
 1. What are you searching for when looking on the team section?
-1. Think aloud while you look at:
+1. Think aloud while you use the site:
   1. The home page
   1. The opening statement
   1. Location of a team member
@@ -41,6 +82,8 @@ Questions 9 months later:
 Quick sprint to update language about 18F and the lines of business Delivery and Consulting. These are largely out of date with the new reorg.
 
 ## All the 18f.gsa.gov stuff on [Google Drive](https://drive.google.com/drive/folders/0B8kn3cuJUwEkX082SVpjMlVhM2M)
+
+Most of this is from research done in late 2014. The idea was to begin a content-heavy rework of the site aimed at elevating information people couldn't find and decluttering the homepage. This fed the analysis work above.
 
 ### Usability testing [(4/17/15)](https://drive.google.com/drive/folders/0B8kn3cuJUwEkfjY3VUV5aEx1OHBJUER6cTA3SkY4VUppdzh6R2xvYm5vaXNYemZyaHYyTzg)
 
