@@ -2,6 +2,10 @@
 
 ### Intake process
 
+#### Issue in the staffing repo
+
+[18F/staffing-and-resources#39](https://github.com/18F/staffing-and-resources/issues/39)
+
 #### Old agendas ([April through November 2015](https://docs.google.com/document/d/1h1dV86D2aTlLiSLyomLoNdGaP7hf2lJhjXf7xPVV49E/edit#heading=h.6rp71cgfo082))
 
 #### Living agenda ([since Nov. 2015](https://docs.google.com/document/d/1ssFdsuGLA_ZQt286ZZeeaXuhuqpNUa5ETY6dx-hXZOI/edit))
