@@ -12,6 +12,9 @@
 
 - This and the old agendas contain links to interviews and notes from phone calls with potential partner agencies
 
+### Information Architecture (04/04/2015)
+[A mural.ly board organizing the information architecture that should guide 18f.gsa.gov progress.](http://mur.al/YPqpzakR)
+
 ### Client specific [intake folders](https://drive.google.com/drive/u/1/folders/0Bw50xHl95jZwfklyNnMwckZwVG4wdzFmSFF2N3ZuQ2xzOVpYMFowVjFwY1F3cFBRWUpweUU)
 
 - Includes notes from intake phone calls, many of these are linked from the agendas, checking there first might save time
